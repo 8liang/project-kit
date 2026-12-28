@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["mcp__fns__*", "mcp__codegraph__*"]
+  },
+  "enabledMcpjsonServers": ["fns", "codegraph"]
+}

@@ -1,0 +1,8 @@
+# 素材制作资料：大型原始文件统一通过 Syncthing 同步，仅脚本与清单入 Git。
+# 注意：以下顶层目录不加尾随斜杠，以同时忽略真实目录与指向 Syncthing 的符号链接。
+/references
+/work
+/concepts
+/backups
+/sources/*
+/exports/*

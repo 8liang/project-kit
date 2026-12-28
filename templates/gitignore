@@ -1,0 +1,27 @@
+.DS_Store
+.idea/
+.vscode/
+.env
+node_modules/
+dist/
+
+# 代理本机配置：MCP 源与各端生成文件（由 project-kit 生成），可能含凭据或本机路径
+.agents/mcp.json
+.agents/mcp_config.json
+.mcp.json
+.cursor/mcp.json
+.codex/config.toml
+.zcode/*
+!.zcode/skills
+.qoder/*
+!.qoder/skills
+.claude/*
+!.claude/skills
+.t3-orca/
+
+# 代理运行产物
+.codegraph/
+.worktrees/
+.superpowers/
+.playwright-cli/
+.playwright-mcp/

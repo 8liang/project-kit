@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "fns": {
+      "url": "https://fns.home.kwolves.com:8081/api/mcp",
+      "type": "http",
+      "bearerTokenEnvVar": "FNS_API_KEY",
+      "headers": {
+        "Content-Type": "application/json",
+        "X-Default-Vault-Name": "__VAULT__",
+        "X-Client": "ObsidianPlugin",
+        "X-Client-Version": "2.0",
+        "X-Client-Name": "home-__VAULT__-claude"
+      }
+    },
+    "codegraph": {
+      "type": "stdio",
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
+    }
+  }
+}
