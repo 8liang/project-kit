@@ -13,7 +13,7 @@
 ## 安装
 
 ```bash
-npx skills add 8liang/project-kit -g -a claude-code -y
+npx skills add 8liang/project-kit -g -a claude-code -a codex -y
 ```
 
 要直接改源码的机器，用克隆加链接：

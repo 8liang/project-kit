@@ -102,7 +102,7 @@ fi
 
 step "派生编辑器配置"
 SYNC_SCRIPT="$SKILL_DIR/scripts/sync_agent_config.py"
-[ -f "$SYNC_SCRIPT" ] || die "找不到生成器 $SYNC_SCRIPT"
+[ -f "$SYNC_SCRIPT" ] || die "找不到生成器 $SYNC_SCRIPT；先安装 project-kit：npx skills add 8liang/project-kit -g -a claude-code -a codex -y"
 
 SYNC_PYTHON="${SYNC_PYTHON:-python3}"
 if ! "$SYNC_PYTHON" -c 'import tomllib' >/dev/null 2>&1; then
