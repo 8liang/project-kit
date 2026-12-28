@@ -13,6 +13,13 @@
 ## 安装
 
 ```bash
+npx skills add 8liang/project-kit -g -a claude-code -y
+```
+
+要直接改源码的机器，用克隆加链接：
+
+```bash
+git clone git@github.com:8liang/project-kit.git ~/Workspace/project-kit
 ln -s ~/Workspace/project-kit ~/.agents/skills/project-kit
 ```
 
@@ -20,7 +27,7 @@ ln -s ~/Workspace/project-kit ~/.agents/skills/project-kit
 
 ```bash
 mkdir -p ~/.agents/skills/syncing-agent-mcp
-ln -s ~/Workspace/project-kit/scripts ~/.agents/skills/syncing-agent-mcp/scripts
+ln -s ~/.agents/skills/project-kit/scripts ~/.agents/skills/syncing-agent-mcp/scripts
 ```
 
 ## 测试
